@@ -1,0 +1,9 @@
+{
+  "name": "lean-mvp-planning-plugin",
+  "version": "1.0.0",
+  "description": "End-to-end Lean Startup / Agile methodology for planning software projects from idea to development-ready state. Covers Discovery, BRD, PRD, and Architecture phases.",
+  "author": {
+    "name": "BookCom Team"
+  },
+  "license": "MIT"
+}
